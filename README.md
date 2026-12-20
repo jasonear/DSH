@@ -1,7 +1,7 @@
 # DSH
 DSH anything
 
-```
+```javascript
 function main(config, profileName) {
   const dns = config.dns || (config.dns = {});
 
