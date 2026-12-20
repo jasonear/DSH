@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "VS Code One Dark Pro Darker",
+    "description": "Applies the One Dark Pro Darker palette from local VS Code to DSH by overriding theme tokens. It takes effect automatically while enabled and is managed from Plugins; pair it with the Dark appearance setting. It changes colours only, makes no network requests, and disabling it restores the built-in theme."
+  }
+}

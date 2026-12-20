@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "VS Code One Dark Pro Darker",
+    "description": "把本机 VS Code 的 One Dark Pro Darker 配色以主题令牌覆盖的方式应用到 DSH。启用后自动生效，在“插件”中管理；请同时将外观设为深色。它只修改配色，不会联网；停用后恢复内置主题。"
+  }
+}
